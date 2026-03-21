@@ -1,0 +1,18 @@
+{
+  "welcome": "Rayhon National Cuisine",
+  "cta_start": "View menu",
+  "secondary": "Order fast via QR at your table",
+  "search_placeholder": "Search dish or category",
+  "add_to_cart": "Add to cart",
+  "out_of_stock": "This item is temporarily unavailable",
+  "popular": "Popular",
+  "new": "New",
+  "promo": "Promo",
+  "cart": "Cart",
+  "checkout": "Checkout",
+  "orders": "Orders",
+  "profile": "Profile",
+  "favorites": "Favorites",
+  "empty": "It’s empty for now",
+  "order_now": "Order now"
+}
